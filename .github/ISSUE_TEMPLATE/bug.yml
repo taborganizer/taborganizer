@@ -1,0 +1,70 @@
+name: Report a bug
+description: Something in Tab Organizer App does not work as it should.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time. **Issues here are public.** Please do not post tab titles, web addresses, screenshots of your tabs or other personal data. Describe what happens with made-up examples instead.
+  - type: input
+    id: version
+    attributes:
+      label: Tab Organizer App version
+      description: Shown at the top of Settings, for example 1.5.1.
+      placeholder: "1.5.1"
+    validations:
+      required: true
+  - type: dropdown
+    id: browser
+    attributes:
+      label: Browser
+      options:
+        - Chrome
+        - Edge
+        - Firefox
+        - Brave
+        - Opera
+        - Vivaldi
+        - Other
+    validations:
+      required: true
+  - type: input
+    id: browser-version
+    attributes:
+      label: Browser version and operating system
+      placeholder: "Chrome 143 on macOS 15"
+    validations:
+      required: false
+  - type: dropdown
+    id: host
+    attributes:
+      label: Where is Tab Organizer App open?
+      options:
+        - Toolbar popup
+        - Side panel / sidebar
+        - Own window
+        - Settings tab
+        - Not sure
+    validations:
+      required: false
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Open Tab Organizer App
+        2. …
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect?
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: What happened instead?
+    validations:
+      required: true

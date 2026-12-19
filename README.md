@@ -8,6 +8,8 @@ Tab Organizer App shows every open tab and tab group of your browser profile in 
 
 ## Feedback
 
-Found a bug or have an idea? Open an issue in this repository. For a bug, please include your browser and its version, the Tab Organizer App version (shown at the top of Settings), the steps to reproduce it, and what you expected instead.
+Found a bug or have an idea? [Open an issue](https://github.com/taborganizer/taborganizer/issues/new/choose) and pick **Report a bug** or **Suggest a feature**. The forms ask for your browser and the Tab Organizer App version (shown at the top of Settings).
 
-You can also write to info@taborganizer.app.
+**Issues are public.** Please do not post tab titles, web addresses, screenshots of your tabs or other personal data. Describe the problem with made-up examples instead.
+
+No GitHub account, or something you would rather not post publicly? Write to info@taborganizer.app.
