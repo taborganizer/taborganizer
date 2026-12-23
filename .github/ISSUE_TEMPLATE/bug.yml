@@ -10,8 +10,8 @@ body:
     id: version
     attributes:
       label: Tab Organizer App version
-      description: Shown at the top of Settings, for example 1.5.1.
-      placeholder: "1.5.1"
+      description: Shown at the top of Settings, for example 1.9.0.
+      placeholder: "1.9.0"
     validations:
       required: true
   - type: dropdown
