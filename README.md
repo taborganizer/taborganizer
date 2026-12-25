@@ -16,6 +16,13 @@
 
 > **About this repository:** this is the public place for bug reports and feature ideas. Tab Organizer App is not open source, and its source code is not in this repository.
 
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/mirror-projection-dark-1000.png">
+    <img src="assets/mirror-projection-light-1000.png" width="500" alt="Tab Organizer App showing a browser tab group and ungrouped tabs in one list, with made-up example tabs">
+  </picture>
+</p>
+
 ## Install
 
 | Browser | Get it from |
@@ -33,6 +40,7 @@ Tab Organizer App is currently free. You do not need an account.
 - **Tab groups:** see and edit your browser's own tab groups in one list.
 - **Search:** find an open tab and switch to it with the keyboard.
 - **Rules:** sort tabs into groups by domain, address or title.
+- **Rule lists:** import a file that sorts many websites into groups at once, or [create your own list](https://www.taborganizer.app/en/create-rule-list) and share it.
 - **Sessions:** save your windows, tabs and groups, and restore them later.
 - **Duplicates:** find tabs that are open more than once and choose which copies to close.
 - **Popup, side panel or window:** open the app the way that suits you.
