@@ -33,6 +33,7 @@ Tab Organizer App is currently free. You do not need an account.
 - **Tab groups:** see and edit your browser's own tab groups in one list.
 - **Search:** find an open tab and switch to it with the keyboard.
 - **Rules:** sort tabs into groups by domain, address or title.
+- **Rule lists:** import a file that sorts many websites into groups at once, or [create your own list](https://www.taborganizer.app/en/create-rule-list) and share it.
 - **Sessions:** save your windows, tabs and groups, and restore them later.
 - **Duplicates:** find tabs that are open more than once and choose which copies to close.
 - **Popup, side panel or window:** open the app the way that suits you.
