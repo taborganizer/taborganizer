@@ -16,6 +16,13 @@
 
 > **About this repository:** this is the public place for bug reports and feature ideas. Tab Organizer App is not open source, and its source code is not in this repository.
 
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/mirror-projection-dark-1000.png">
+    <img src="assets/mirror-projection-light-1000.png" width="500" alt="Tab Organizer App showing a browser tab group and ungrouped tabs in one list, with made-up example tabs">
+  </picture>
+</p>
+
 ## Install
 
 | Browser | Get it from |
